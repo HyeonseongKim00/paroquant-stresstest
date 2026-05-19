@@ -1,0 +1,116 @@
+[
+  {
+    "name": "givens_g128_nr2",
+    "pt": "output/stress/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "givens",
+    "group_size": 128,
+    "num_rotations": 2,
+    "ppl_wiki": 23.53,
+    "n_iter": 1000,
+    "median_us": 478.18804159760475,
+    "mean_us": 478.3884799107909,
+    "p95_us": 490.5480891466141,
+    "peak_mem_mb": 50.26416015625,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 35651584,
+    "gflops_per_sec": 74.555574164694
+  },
+  {
+    "name": "givens_g128_nr8",
+    "pt": "output/run7_givens_g128/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "givens",
+    "group_size": 128,
+    "num_rotations": 8,
+    "ppl_wiki": 23.33,
+    "n_iter": 1000,
+    "median_us": 493.0580034852028,
+    "mean_us": 493.4341427870095,
+    "p95_us": 504.63806837797165,
+    "peak_mem_mb": 50.28466796875,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 111149056,
+    "gflops_per_sec": 225.42795211585224
+  },
+  {
+    "name": "givens_g64_nr8",
+    "pt": "output/run7_givens_g64/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "givens",
+    "group_size": 64,
+    "num_rotations": 8,
+    "ppl_wiki": 22.66,
+    "n_iter": 1000,
+    "median_us": 491.4281889796257,
+    "mean_us": 491.51268880814314,
+    "p95_us": 501.47809088230133,
+    "peak_mem_mb": 50.53466796875,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 111149056,
+    "gflops_per_sec": 226.17558066985077
+  },
+  {
+    "name": "hadamard_g128",
+    "pt": "output/run7_hadamard_g128/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "hadamard",
+    "group_size": 128,
+    "num_rotations": null,
+    "ppl_wiki": 22.8,
+    "n_iter": 1000,
+    "median_us": 454.1780799627304,
+    "mean_us": 454.5252304524183,
+    "p95_us": 466.7779430747032,
+    "peak_mem_mb": 58.4130859375,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 547356672,
+    "gflops_per_sec": 1205.1587166974587
+  },
+  {
+    "name": "hadamard_g64",
+    "pt": "output/run7_hadamard_g64/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "hadamard",
+    "group_size": 64,
+    "num_rotations": null,
+    "ppl_wiki": 22.64,
+    "n_iter": 1000,
+    "median_us": 453.1680606305599,
+    "mean_us": 453.37596721947193,
+    "p95_us": 464.8980684578419,
+    "peak_mem_mb": 58.6396484375,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 278921216,
+    "gflops_per_sec": 615.4917793895173
+  },
+  {
+    "name": "hadamard_g32",
+    "pt": "output/run7_hadamard_g32/Qwen3-0.6B/0.self_attn.q_proj.pt",
+    "method": "hadamard",
+    "group_size": 32,
+    "num_rotations": null,
+    "ppl_wiki": 22.27,
+    "n_iter": 1000,
+    "median_us": 453.6183550953865,
+    "mean_us": 454.13125213235617,
+    "p95_us": 465.97886830568314,
+    "peak_mem_mb": 59.1337890625,
+    "weight_shape": [
+      2048,
+      1024
+    ],
+    "theoretical_flops": 144703488,
+    "gflops_per_sec": 318.99830854413256
+  }
+]
